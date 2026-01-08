@@ -57,18 +57,18 @@ public class RotaWork {
 
         for (int i = start; i < end + 2 - numberToPick; i++) {
 
-            // 先选这个
+            // Select this element
             array[i] = 1;
             getResult(i + 1, end, numberToPick - 1, array);
 
-            // 再不选这个
+            // Unselect this element
             array[i] = 0;
         }
     }
 
     private boolean evenDistributed(int[] array) {
         int evenNumber = array.length * 3 / 25;
-        // 确保每列平衡
+        // Ensure each column is balanced
         for (int i = 0; i < 5; i++) {
             int columnSum = 0;
 
@@ -83,7 +83,7 @@ public class RotaWork {
             }
         }
 
-        // 确保每行平衡
+        // Ensure each row is balanced
 
         for (int i = 0; i < array.length / 5; i++) {
             int rowSum = 0;
